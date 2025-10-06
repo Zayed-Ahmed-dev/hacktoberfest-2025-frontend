@@ -1,5 +1,11 @@
 import { useState } from 'react';
 import { ArrowRight } from 'lucide-react';
+import {
+  FaYoutube,
+  FaLinkedin,
+  FaXTwitter,
+  FaFacebook,
+} from 'react-icons/fa6'; // using modern Font Awesome 6 icons
 
 const customerCare = [
   { name: 'My Account', href: '/login' },
@@ -39,19 +45,17 @@ export default function TopFooter() {
             alt="CoreX"
             className="mb-4 w-32"
           />
-          <ul className="flex space-x-2 mb-4">
+
+          {/* Social Icons */}
+          <ul className="flex space-x-4 mb-4">
             <li>
               <a
                 href="#"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-neutral-300 transition-transform duration-300 ease-in-out"
+                className="text-neutral-300 transition-transform duration-300 ease-in-out hover:scale-110 hover:rotate-2 hover:shadow-lg"
               >
-                <img
-                  src="/images/youtube_icon.png"
-                  alt="YouTube"
-                  className="w-6 h-6 hover:scale-110 transform hover:rotate-2 hover:shadow-lg"
-                />
+                <FaYoutube size={24} />
               </a>
             </li>
             <li>
@@ -59,13 +63,9 @@ export default function TopFooter() {
                 href="#"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-neutral-300 transition-transform duration-300 ease-in-out"
+                className="text-neutral-300 transition-transform duration-300 ease-in-out hover:scale-110 hover:rotate-2 hover:shadow-lg"
               >
-                <img
-                  src="/images/linkedin_icon.png"
-                  alt="LinkedIn"
-                  className="w-6 h-6 hover:scale-110 transform hover:rotate-2 hover:shadow-lg"
-                />
+                <FaLinkedin size={24} />
               </a>
             </li>
             <li>
@@ -73,13 +73,9 @@ export default function TopFooter() {
                 href="#"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-neutral-300 transition-transform duration-300 ease-in-out"
+                className="text-neutral-300 transition-transform duration-300 ease-in-out hover:scale-110 hover:rotate-2 hover:shadow-lg"
               >
-                <img
-                  src="/images/x_icon.png"
-                  alt="Twitter"
-                  className="w-6 h-6 hover:scale-110 transform hover:rotate-2 hover:shadow-lg"
-                />
+                <FaXTwitter size={24} />
               </a>
             </li>
             <li>
@@ -87,16 +83,13 @@ export default function TopFooter() {
                 href="#"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-neutral-300 transition-transform duration-300 ease-in-out"
+                className="text-neutral-300 transition-transform duration-300 ease-in-out hover:scale-110 hover:rotate-2 hover:shadow-lg"
               >
-                <img
-                  src="/images/facebook_icon.png"
-                  alt="Facebook"
-                  className="w-6 h-6 hover:scale-110 transform hover:rotate-2 hover:shadow-lg"
-                />
+                <FaFacebook size={24} />
               </a>
             </li>
           </ul>
+
           <address className="underline not-italic text-sm leading-relaxed">
             1234 N Main St,
             <br /> Chicago, IL 60607
